@@ -1,0 +1,13 @@
+# VS / VS Code
+.vs/
+*.user
+*.suo
+
+# Build output for the inner project
+ApiAiBlazorLab/bin/
+ApiAiBlazorLab/obj/
+
+# App settings with secrets
+ApiAiBlazorLab/appsettings.json
+ApiAiBlazorLab/appsettings.Development.json
+ApiAiBlazorLab/appsettings.Production.json
